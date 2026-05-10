@@ -43,7 +43,7 @@ read_input() {
         value="$default_val"
     fi
 
-    eval "$var_name='\$value'"
+    printf -v "$var_name" '%s' "$value"
 }
 
 confirm() {
